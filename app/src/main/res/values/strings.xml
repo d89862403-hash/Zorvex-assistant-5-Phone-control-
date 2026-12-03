@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ZORVEX</string>
+    <string name="notification_listener_label">ZORVEX Missed Notifications</string>
+    <string name="foreground_channel_name">ZORVEX Assistant Service</string>
+    <string name="foreground_notification_title">ZORVEX Active</string>
+    <string name="foreground_notification_text">Ready for voice commands and local phone actions</string>
+    <string name="phone_control_label">Phone control (voice assistant)</string>
+    <string name="phone_control_accessibility_description">Lets the assistant read what\'s on your screen and tap, type and scroll for you, only when you ask by voice. Taps that send, call, delete or pay wait for you to press Allow. It never reads banking, UPI, password or Settings apps, and doesn\'t store or upload what it reads except to answer you through Gemini.</string>
+</resources>

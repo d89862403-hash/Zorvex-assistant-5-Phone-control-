@@ -1,0 +1,9 @@
+<resources>
+    <color name="zorvex_bg">#050507</color>
+    <color name="zorvex_icon_bg">#000000</color>
+    <color name="zorvex_panel">#0B0B10</color>
+    <color name="zorvex_cyan">#EF4444</color>
+    <color name="zorvex_blue">#DC2626</color>
+    <color name="zorvex_purple">#991B1B</color>
+    <color name="zorvex_white">#F5F5F7</color>
+</resources>

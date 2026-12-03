@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.Zorvex" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/zorvex_bg</item>
+        <item name="android:statusBarColor">@color/zorvex_bg</item>
+        <item name="android:navigationBarColor">@color/zorvex_bg</item>
+        <item name="colorPrimary">@color/zorvex_cyan</item>
+        <item name="colorSecondary">@color/zorvex_purple</item>
+    </style>
+
+    <style name="Theme.Zorvex.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/zorvex_icon_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Zorvex</item>
+    </style>
+</resources>
